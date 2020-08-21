@@ -38,4 +38,4 @@ And soon you will see the result of the program in json-format. It might be usef
 end:
 rjmp end
 ```
-...so that MDX terminates under 5 seconds.
+...so that MDX terminates in under 5 seconds.
