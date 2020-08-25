@@ -95,7 +95,44 @@ Analogous to 'rn' the 'rp' command will take us to the previous register page.
 
 # Next Data Cell (dn)
 
-[Work in progress...]
+If you want to scroll through your data memory just use the 'dn' command.
+
+```console
+>>> dn
+```
+
+# Previous Data Cell (dp)
+
+The counterpart of 'dn' is 'dp':
+
+```console
+>>> dp
+```
+
+# Jumping on Breakpoints
+
+Now, let us assume, we just set a breakpoint at line 38:
+
+```assembly
+36 [->] push XH
+37      push XL
+38 [b+] rcall calc
+```
+The 'jb <delay>' command speeds up the execution until the program counter reaches a breakpoint. We also have to specify a delay in milliseconds:
+
+```console
+>>> jb 100
+```
+If we want to jump instantly to our breakpoints, setting the delay equals to 0 will help:
+
+```console
+>>> jb 0
+```
+Important: 1ms <= delays <= 10ms are not recommended.
+
+# Next EEPROM Cell (en)
+
+[In progress..] 
 
 # Cheatsheet
 
