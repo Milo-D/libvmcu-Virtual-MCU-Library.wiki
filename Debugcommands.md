@@ -162,6 +162,7 @@ Important: 1ms <= delays <= 10ms are not recommended.
 | xec           | start end     | EEP. Mem. as char literal   |
 | xdc           | start end     | Data Mem. as char literal   |
 | leep          | file.eep.hex  | Load .eep.hex into MCU      |
+| cycles        | none          | Show current Cycles         |
 | q             | none          | Back to File Selector       |
 | q + q         | none          | Quit                        |
 | ?             | none          | Show Help (in progress)     |
