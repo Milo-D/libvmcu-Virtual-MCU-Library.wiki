@@ -24,7 +24,7 @@ This will disassemble 'file.hex'. The result will be printed to stdout.
 
 ### Headless Mode
 
-This mode will step through the specified file without showing you the internals or the steps in-between. After detecting EOF (or max. 5 seconds runtime) MDX will terminate and print the latest internal memory-data in form of a json-file to stdout. This might be useful when fuzzing AVR programs or when you just need a quick result.
+This mode will step through the specified file without showing you the internals or the steps in-between. When stepping over illegal opcodes (or max. 5 seconds runtime) MDX will terminate and print the latest internal memory-data in form of a json-file to stdout. This might be useful when fuzzing AVR programs or when you just need a quick result.
 
 ```console
 You@Terminal:~$ mdx -hl file.hex
