@@ -132,7 +132,160 @@ Important: 1ms <= delays <= 10ms are not recommended.
 
 # Next EEPROM Cell (en)
 
-[In progress..] 
+Analogous to the 'dn'/'dp' commands, we can scroll (towards high address) through the EEPROM with 'en':
+
+```console
+>>> en
+```
+
+# Previous EEPROM Cell (ep)
+
+'ep' will show us lower addresses of the EEPROM:
+
+```console
+>>> ep
+```
+
+# Examine Data (xd)
+
+But what happens if we are at (data)-address 0x0060 and we want to look at address 0x085f ? 
+
+```assembly
+0x005c      0xe0
+0x005d      0x00
+0x005e      0x00
+0x005f      0x0f
+0x0060      0x11
+0x0061      0x00
+0x0062      0x00
+0x0063      0x00
+0x0064      0x21
+```
+Scrolling from 0x0060 to 0x085f would take too much time. That's where we can use the examine commands. In
+this case we need the 'xd' command:
+
+```console
+>>> xd 0x085f
+```
+Instead of writing '0x085f' we can write '85f' too...Anyway, this takes us to this region:
+
+```assembly
+0x085b      0x00
+0x085c      0x00
+0x085d      0x00
+0x085e      0x01
+0x085f      0xc1
+
+
+
+
+```
+Also the value of the specified address will be printed on the Outputpanel.
+
+# Examine EEPROM (xe)
+
+Same goes for the EEPROM. 'xe' will jump directly to the specified address and print out the value:
+
+```console
+>>> xe 0x0021
+```
+
+# Examine EEPROM as a char literal (xec)
+
+The 'xec' command allows us to interpret (and print) the EEPROM value as a char literal. It accepts two arguments,
+first is the start address, and second is the length. For example we could have something like this...
+
+```assembly
+0x000a      0x64
+```
+...and by using 'xec'...
+
+```console
+>>> xec 0x000a 1
+```
+... we will get something like this:
+
+```console
+(mdx) EEPROM[0x000a][1] ~> "d"
+```
+
+# Examine DATA as a char literal (xdc)
+
+'xdc' behaves exactly the same as 'xec' except that it operates on the DATA memory:
+
+```console
+>>> xdc 0x0060 12
+```
+This will print a char literal from DATA address 0x0060 to 0x006b.
+
+# Examine DATA as a Bitfield (xdb)
+
+'xdb' prints a single byte in DATA space as its corresponding bitfield. This is especially helpful when dealing with SFRs like
+EECR.
+
+```console
+>>> xdb 0x003c
+```
+
+```console
+(mdx) 0x003c ~> 0000 0110
+```
+
+# Load .eep.hex into EEPROM (leep)
+
+If we want to load an additional .eep.hex file into MDX, we can use the 'leep' command. The path to the .eep.hex file is required.
+
+```console
+>>> leep test/eeprom/load.eep.hex
+```
+This will load 'test/eeprom/load.eep.hex' into our EEPROM.
+
+# Show current Cycles (cycles)
+
+Simply prints out current cyclecount. No arguments required.
+
+```console
+>>> cycles
+```
+
+```console
+(mdx) Cycles: 121
+```
+# Show Clock of MCU (clock)
+
+'cycles' shows us the current clock of our microcontroller.
+
+```console
+>>> clock
+```
+
+```console
+(mdx) Clock: 1.000.000 [Hz]
+```
+
+# Show elapsed time (time)
+
+'time' prints the elapsed time based on clock and current cycle-count.
+
+```console
+>>> time
+```
+
+```console
+(mdx) Elapsed Time: 82.000000 [μs]
+```
+
+# Back to File-Selector (q)
+
+'q' takes us to the file-selector (MainWindow), where we can switch between debug sessions. When switching to another file, the current debugstate is saved and you can resume by switching back.
+
+```console
+>>> q
+```
+
+# Quit (q + q)
+
+Pressing once again 'q' in the file-selector (MainWindow) will quit MDX.
 
 # Cheatsheet
 
