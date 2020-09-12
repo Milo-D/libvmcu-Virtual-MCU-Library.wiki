@@ -161,6 +161,7 @@ Important: 1ms <= delays <= 10ms are not recommended.
 | xe            | address       | Examine EEPROM Memory       |
 | xec           | start end     | EEP. Mem. as char literal   |
 | xdc           | start end     | Data Mem. as char literal   |
+| xdb           | address       | Data Mem. as Bitfield       |
 | leep          | file.eep.hex  | Load .eep.hex into MCU      |
 | cycles        | none          | Show current Cycles         |
 | clock         | none          | Show Clock Frequency        |
