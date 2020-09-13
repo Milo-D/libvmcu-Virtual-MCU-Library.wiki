@@ -1,4 +1,40 @@
-In this chapter we are going to talk about all the commands available in MDX. This page will be updated regularly whenever a new command is available. On the bottom of this page you will find a short cheatsheet.
+In this chapter we are going to talk about all the commands available in MDX. This page will be updated regularly whenever a new command is available. Below you will find a short Cheatsheet and then a detailed explanation of each command.
+
+# Cheatsheet
+
+| Table Commands| Arguments     | Description                 |
+| ------------- |:-------------:|:----------------------------|
+| break         | address       | Setting a Debug Breakpoint  |
+| unbreak       | address       | Removing Debug Breakpoint   |
+| def           | alias seq     | Defining 'seq' as 'alias'   |
+| pn            | none          | Show next Table Page        |
+| pp            | none          | Show previous Table Page    |
+   
+   
+   
+| Debug Commands| Arguments     | Description                 |
+| ------------- |:-------------:|:----------------------------|
+| n             | none          | Single Step forward         |
+| b             | none          | Step backwards              |
+| rn            | none          | Show next GPR Page          |
+| rp            | none          | Show prev. GPR Page         |
+| dn            | none          | Scroll to next Data Cell    |
+| dp            | none          | Scroll to prev. Data Cell   |
+| jb            | delay in ms   | Jump to next Breakpoint     |
+| en            | none          | Scroll to next EEPROM Cell  |
+| ep            | none          | Scroll to prev. EEPROM Cell |
+| xd            | address       | Examine Data Memory         |
+| xe            | address       | Examine EEPROM Memory       |
+| xec           | start end     | EEP. Mem. as char literal   |
+| xdc           | start end     | Data Mem. as char literal   |
+| xdb           | address       | Data Mem. as Bitfield       |
+| leep          | file.eep.hex  | Load .eep.hex into MCU      |
+| cycles        | none          | Show current Cycles         |
+| clock         | none          | Show Clock Frequency        |
+| time          | none          | Show elapsed Time           |
+| q             | none          | Back to File Selector       |
+| q + q         | none          | Quit                        |
+| ?             | none          | Show Help (in progress)     |
 
 # Setting Breakpoints (break)
 
@@ -109,7 +145,7 @@ The counterpart of 'dn' is 'dp':
 >>> dp
 ```
 
-# Jumping on Breakpoints
+# Jumping on Breakpoints (jb)
 
 Now, let us assume, we just set a breakpoint at line 38:
 
@@ -286,39 +322,3 @@ Simply prints out current cyclecount. No arguments required.
 # Quit (q + q)
 
 Pressing once again 'q' in the file-selector (MainWindow) will quit MDX.
-
-# Cheatsheet
-
-| Table Commands| Arguments     | Description                 |
-| ------------- |:-------------:|:----------------------------|
-| break         | address       | Setting a Debug Breakpoint  |
-| unbreak       | address       | Removing Debug Breakpoint   |
-| def           | alias seq     | Defining 'seq' as 'alias'   |
-| pn            | none          | Show next Table Page        |
-| pp            | none          | Show previous Table Page    |
-   
-   
-   
-| Debug Commands| Arguments     | Description                 |
-| ------------- |:-------------:|:----------------------------|
-| n             | none          | Single Step forward         |
-| b             | none          | Step backwards              |
-| rn            | none          | Show next GPR Page          |
-| rp            | none          | Show prev. GPR Page         |
-| dn            | none          | Scroll to next Data Cell    |
-| dp            | none          | Scroll to prev. Data Cell   |
-| jb            | delay in ms   | Jump to next Breakpoint     |
-| en            | none          | Scroll to next EEPROM Cell  |
-| ep            | none          | Scroll to prev. EEPROM Cell |
-| xd            | address       | Examine Data Memory         |
-| xe            | address       | Examine EEPROM Memory       |
-| xec           | start end     | EEP. Mem. as char literal   |
-| xdc           | start end     | Data Mem. as char literal   |
-| xdb           | address       | Data Mem. as Bitfield       |
-| leep          | file.eep.hex  | Load .eep.hex into MCU      |
-| cycles        | none          | Show current Cycles         |
-| clock         | none          | Show Clock Frequency        |
-| time          | none          | Show elapsed Time           |
-| q             | none          | Back to File Selector       |
-| q + q         | none          | Quit                        |
-| ?             | none          | Show Help (in progress)     |
