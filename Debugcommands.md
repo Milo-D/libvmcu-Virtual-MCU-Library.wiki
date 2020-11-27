@@ -21,6 +21,7 @@ In this chapter we are going to talk about all the commands available in MDX. Th
 | dn            | none          | Scroll to next Data Cell    |
 | dp            | none          | Scroll to prev. Data Cell   |
 | jb            | delay in ms   | Jump to next Breakpoint     |
+| jc            | cycles        | Jump n Cycles forward       |
 | en            | none          | Scroll to next EEPROM Cell  |
 | ep            | none          | Scroll to prev. EEPROM Cell |
 | xd            | address       | Examine Data Memory         |
@@ -165,6 +166,18 @@ If we want to jump instantly to our breakpoints, setting the delay equals to 0 w
 >>> jb 0
 ```
 Important: 1ms <= delays <= 10ms are not recommended.
+
+# Jumping n Cycles forward (jc)
+
+Now imagine you've configured the EEPROM for a Write Access and now you are stuck in a waitloop and you have no line of code to set a breakpoint. That is why 'jc <n cycles>' exists. It allows us to jump independently from any breakpoint. It behaves like a breakpoint in the timeline of the Microcontroller.
+
+Back to the EEPROM example: On the ATmega328(P) an atomic Erase/Write Access needs approx. 26,368 Cycles of the internal calibrated RC Oscillator in order to finish the operation. Now let us assume that we are simulating the ATmega328P with a clockspeed of 1MHz. The internal RC Oscillator is clocking with approx. 8MHz. That leads us to following calculation: 
+
+(26,368 [RC cycles] / (8 [MHz] / 1 [MHz])) = 3296 [CPU cycles]. Therefore we can easily skip the Write Access time with this command:
+
+```console
+>>> jc 3296
+```
 
 # Next EEPROM Cell (en)
 
