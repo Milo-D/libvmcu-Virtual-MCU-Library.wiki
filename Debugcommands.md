@@ -33,6 +33,7 @@ In this chapter we are going to talk about all the commands available in MDX. Th
 | cycles        | none          | Show current Cycles         |
 | clock         | none          | Show Clock Frequency        |
 | time          | none          | Show elapsed Time           |
+| cc            | line comment  | Create comment in disasm.   |
 | q             | none          | Back to File Selector       |
 | q + q         | none          | Quit                        |
 | ?             | none          | Show Help (in progress)     |
@@ -323,6 +324,21 @@ Simply prints out current cyclecount. No arguments required.
 ```console
 (mdx) Elapsed Time: 82.000000 [μs]
 ```
+
+# Create comment in disassembly (cc)
+
+By default, MDX creates generic comments for each instruction when disassembling. If we want to replace some of these comments, we can easily create a new individual comment with 'cc [line] [comment]'
+
+```assembly
+1 jmp L0       ; PC <- 0x34
+```
+```console
+>>> cc 1 reset_vector
+```
+```assembly
+1 jmp L0       ; reset_vector
+```
+Currently, it is not allowed to use whitespace in the comments. Any comment with whitespace will be ignored. This will change soon, until then, it is recommended to use underscores, etc.
 
 # Back to File-Selector (q)
 
