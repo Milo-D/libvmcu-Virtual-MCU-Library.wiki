@@ -40,19 +40,25 @@ In this chapter we are going to talk about all the commands available in MDX. Th
 
 # Setting Breakpoints (break)
 
-Quite trivial, but for the sake of completeness: We can set a breakpoint with the 'break' command. For example, let us set a breakpoint at line 38:
+Quite trivial, but for the sake of completeness: We can set a breakpoint with the 'break' command. For example, let us set a breakpoint at address 0x0038:
+
+```console
+>>> break 0x0038
+```
+or simply
 
 ```console
 >>> break 38
 ```
-A red marker [b+] should appear at line 38. If not contact me ;)
+
+A red marker [b+] should appear at address 0x0038. If not contact me ;)
 
 # Removing Breakpoints (unbreak)
 
-We've just set a breakpoint at line 38 but sadly that is not our desired line. So let's remove this breakpoint:
+We've just set a breakpoint at 0x0038 but sadly that is not our desired line. So let's remove this breakpoint:
 
 ```console
->>> unbreak 38
+>>> unbreak 0x0038
 ```
 This should remove our breakpoint.
 
@@ -149,12 +155,12 @@ The counterpart of 'dn' is 'dp':
 
 # Jumping on Breakpoints (jb)
 
-Now, let us assume, we just set a breakpoint at line 38:
+Now, again, let us assume, we just set a breakpoint at 0x0038:
 
 ```assembly
-36 [->] push XH
-37      push XL
-38 [b+] rcall calc
+0x0036 [->] push XH
+0x0037      push XL
+0x0038 [b+] rcall calc
 ```
 The 'jb <delay>' command speeds up the execution until the program counter reaches a breakpoint. We also have to specify a delay in milliseconds:
 
@@ -327,16 +333,16 @@ Simply prints out current cyclecount. No arguments required.
 
 # Create comment in disassembly (cc)
 
-By default, MDX creates generic comments for each instruction when disassembling. If we want to replace some of these comments, we can easily create a new individual comment with 'cc [line] [comment]'
+By default, MDX creates generic comments for each instruction when disassembling. If we want to replace some of these comments, we can easily create a new individual comment with 'cc [address] [comment]'
 
 ```assembly
-1 jmp L0       ; PC <- 0x34
+0x0001 jmp L0       ; PC <- 0x34
 ```
 ```console
->>> cc 1 reset_vector
+>>> cc 0x0001 reset_vector
 ```
 ```assembly
-1 jmp L0       ; reset_vector
+0x0001 jmp L0       ; reset_vector
 ```
 Currently, it is not allowed to use whitespace in the comments. Any comment with whitespace will be ignored. This will change soon, until then, it is recommended to use underscores, etc.
 
