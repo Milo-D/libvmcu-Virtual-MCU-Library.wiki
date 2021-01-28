@@ -29,6 +29,7 @@ In this chapter we are going to talk about all the commands available in MDX. Th
 | xec           | start end     | EEP. Mem. as char literal   |
 | xdc           | start end     | Data Mem. as char literal   |
 | xdb           | address       | Data Mem. as Bitfield       |
+| xeb           | address       | EEP. Mem. as Bitfield       |
 | leep          | file.eep.hex  | Load .eep.hex into MCU      |
 | cycles        | none          | Show current Cycles         |
 | clock         | none          | Show Clock Frequency        |
@@ -285,6 +286,19 @@ EECR.
 
 ```console
 (mdx) 0x003c ~> 0000 0110
+```
+
+# Examine EEPROM as a Bitfield (xeb)
+
+'xeb' prints the binary representation of the specified EEPROM byte.
+
+
+```console
+>>> xeb 0x0200
+```
+
+```console
+(mdx) 0x0200 ~> 1111 1111
 ```
 
 # Load .eep.hex into EEPROM (leep)
