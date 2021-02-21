@@ -1,1 +1,8 @@
-MDX is a Debugger/Simulator for AVR Microcontrollers. It also serves as a reverse engineering tool. Although MDX has been around for 1 year, it is still in development and the supported instruction set is still incomplete. But I will be constantly working on MDX in order to provide the best support for this tool.
+## Preamble
+
+libvmcu is a library for static and dynamic analysis of AVR binaries. It could be used to
+
+- test software of embedded projects
+- build debuggers/simulators
+- explore machine code
+- analyze binaries
