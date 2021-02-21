@@ -1,3 +1,5 @@
+**Note: This Wiki page needs an update**
+
 MDX has three different modes, each specified by an argument:
 
 - Interactive Mode (default mode)
