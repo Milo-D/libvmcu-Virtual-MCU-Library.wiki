@@ -1,3 +1,5 @@
+**Note: This Wiki page needs an update**
+
 In this chapter we are going to talk about all the commands available in MDX. This page will be updated regularly whenever a new command is available. Below you will find a short Cheatsheet and then a detailed explanation of each command.
 
 # Cheatsheet
