@@ -27,7 +27,6 @@ int main(const int argc, const char **argv) {
 ### Notes
 
 **1** The integer value of VMCU_REGISTER_Rx is equal to x. \
-**2** Unlike other enumerations, VMCU_REGISTER does not have a VMCU_REGISTER_NONE.
 
 
 
