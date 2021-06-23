@@ -7,7 +7,7 @@ VMCU_IKEY (instruction key) is an enumeration of AVR instructions. For example V
 ### Example
 
 ```c
-#include "libvmcu_analyzer.h" // VMCU_REGISTER
+#include "libvmcu_analyzer.h" // VMCU_IKEY
 
 int main(const int argc, const char **argv) {
    
