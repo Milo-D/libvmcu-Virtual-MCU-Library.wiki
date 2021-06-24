@@ -7,3 +7,4 @@
 * [VMCU_IKEY](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_IKEY)
 * [VMCU_SFR](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_SFR)
 * [VMCU_OPTYPE](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_OPTYPE)
+* [VMCU_GROUP](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_GROUP)
