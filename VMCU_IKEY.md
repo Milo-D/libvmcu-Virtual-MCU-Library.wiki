@@ -1,6 +1,10 @@
+### Definition
+
 | Defined in libvmcu_analyzer.h | 
 | :---:   | 
 |   ```typedef enum { ..., VMCU_IKEY_LDI, ... } VMCU_IKEY;``` | 
+
+### Description
 
 ```VMCU_IKEY``` (instruction key) is an enumeration of AVR instructions. For example ```VMCU_IKEY_MOVW``` = movw. 
 
