@@ -16,7 +16,7 @@ Enumeration of assembly operand types. For example, ```VMCU_OPTYPE_IO5``` for a 
 | ```uint32_t p```| ```P22```|
 | ```int16_t s```| ```S7, S12```|
 | ```VMCU_REGISTER r```| ```R```|
-| ```vmcu_register_t rp```| ```RP```|
+| ```vmcu_registerpair_t rp```| ```RP```|
 
 ### Example
 
