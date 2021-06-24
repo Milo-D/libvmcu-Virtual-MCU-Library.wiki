@@ -1,6 +1,10 @@
+### Definition
+
 | Defined in libvmcu_analyzer.h | 
 | :---:   | 
 |   ```typedef enum { VMCU_REGISTER_R0, ... } VMCU_REGISTER;``` | 
+
+### Description
 
 Enumeration of AVR general purpose registers r0-r31 (
 ```VMCU_REGISTER_R0```, ```VMCU_REGISTER_R1```, ..., ```VMCU_REGISTER_R31```).
