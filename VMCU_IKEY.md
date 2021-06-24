@@ -2,7 +2,7 @@
 | :---:   | 
 |   ```typedef enum { ..., VMCU_IKEY_LDI, ... } VMCU_IKEY;``` | 
 
-VMCU_IKEY (instruction key) is an enumeration of AVR instructions. For example VMCU_IKEY_MOVW = movw. 
+```VMCU_IKEY``` (instruction key) is an enumeration of AVR instructions. For example ```VMCU_IKEY_MOVW = movw```. 
 
 ### Example
 
@@ -38,6 +38,6 @@ int main(const int argc, const char **argv) {
 
 ### Notes
 
-**1** The integer value of a single VMCU_IKEY does not have a special meaning.  \
-**2** VMCU_IKEY_DATA (= -1) is not a real instruction but stands for .dw directive \
+**1** The integer value of a single ```VMCU_IKEY``` does not have a special meaning.  \
+**2** ```VMCU_IKEY_DATA (= -1)``` is not a real instruction but stands for .dw directive \
 **3** Illegal opcodes are translated into .dw directives. 
