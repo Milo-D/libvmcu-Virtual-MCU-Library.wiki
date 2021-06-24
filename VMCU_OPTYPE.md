@@ -1,3 +1,5 @@
+### Definition
+
 | Defined in libvmcu_analyzer.h | 
 | :---:   | 
 |   ```typedef enum { ..., VMCU_OPTYPE_S12, ... } VMCU_OPTYPE;``` | 
