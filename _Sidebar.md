@@ -5,3 +5,4 @@
 * [Architecture: Concept](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/Architecture:-Concept)
 * [VMCU_REGISTER](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_REGISTER)
 * [VMCU_IKEY](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_IKEY)
+* [VMCU_SFR](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_SFR)
