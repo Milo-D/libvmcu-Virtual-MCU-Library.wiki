@@ -2,7 +2,8 @@
 | :---:   | 
 |   ```typedef enum { VMCU_REGISTER_R0, ... } VMCU_REGISTER;``` | 
 
-Enumeration of AVR general purpose registers r0-r31 (VMCU_REGISTER_R0, VMCU_REGISTER_R1, ..., VMCU_REGISTER_R31).
+Enumeration of AVR general purpose registers r0-r31 (
+```VMCU_REGISTER_R0```, ```VMCU_REGISTER_R1```, ..., ```VMCU_REGISTER_R31```).
 
 ### Example
 
@@ -26,7 +27,7 @@ int main(const int argc, const char **argv) {
 
 ### Notes
 
-**1** The integer value of VMCU_REGISTER_Rx is equal to x. \
+**1** The integer value of ```VMCU_REGISTER_Rx``` is equal to x. \
 
 
 
