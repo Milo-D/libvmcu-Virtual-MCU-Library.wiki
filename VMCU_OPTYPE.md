@@ -66,8 +66,8 @@ r1:r0
 
 ### Notes
 
-**1** The integer value of a single VMCU_OPTYPE does not have a special meaning  \
-**2** VMCU_OPTYPE_NONE = -1 (no type, therefore no operand) \
+**1** The integer value of a single ```VMCU_OPTYPE``` does not have a special meaning  \
+**2** ```VMCU_OPTYPE_NONE``` = -1 (no type, therefore no operand) \
 
 ### References
 
