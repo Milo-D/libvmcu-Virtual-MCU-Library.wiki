@@ -2,6 +2,8 @@
 | :---:   | 
 |   ```typedef enum { ..., VMCU_OPTYPE_S12, ... } VMCU_OPTYPE;``` | 
 
+### Description
+
 Enumeration of assembly operand types. For example, ```VMCU_OPTYPE_IO5``` for a 5-bit I/O address or \
 ```VMCU_OPTYPE_RP``` for a registerpair.
 
