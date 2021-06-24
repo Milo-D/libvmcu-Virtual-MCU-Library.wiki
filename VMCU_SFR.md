@@ -1,6 +1,10 @@
+### Definition
+
 | Defined in libvmcu_analyzer.h | 
 | :---:   | 
 |   ```typedef enum { ..., VMCU_SFR_UBRR0H, ... } VMCU_SFR;``` | 
+
+### Description
 
 Enumeration of AVR special function registers (SFRs). For example, ```VMCU_SFR_EECR``` = EECR (eeprom control register).
 
