@@ -21,7 +21,7 @@ Enumeration of assembly operand types. For example, ```VMCU_OPTYPE_IO5``` for a 
 ### Example
 
 ```c
-#include "libvmcu_analyzer.h" // VMCU_SFR
+#include "libvmcu_analyzer.h" // VMCU_OPTYPE
 
 static inline void print_regpair(const vmcu_registerpair_t *rp) {
 
