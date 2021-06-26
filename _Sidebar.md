@@ -8,3 +8,4 @@
 * [VMCU_SFR](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_SFR)
 * [VMCU_OPTYPE](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_OPTYPE)
 * [VMCU_GROUP](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_GROUP)
+* [VMCU_VECT](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_VECT)
