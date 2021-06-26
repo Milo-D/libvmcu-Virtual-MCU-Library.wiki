@@ -63,8 +63,7 @@ push r24
 ### Notes
 
 **1** The integer value of a single ```VMCU_VECT``` does not have a special meaning  \
-**2** ```VMCU_VECT_NONE``` = -1 (no IRQ vector) \
-**3**
+**2** ```VMCU_VECT_NONE``` = -1 (no IRQ vector)
 
 ### References
 
