@@ -9,3 +9,4 @@
 * [VMCU_OPTYPE](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_OPTYPE)
 * [VMCU_GROUP](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_GROUP)
 * [VMCU_VECT](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_VECT)
+* [VMCU_DEVICE](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_DEVICE)
