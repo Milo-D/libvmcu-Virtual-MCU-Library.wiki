@@ -11,3 +11,4 @@
 * [VMCU_VECT](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_VECT)
 * [VMCU_DEVICE](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/VMCU_DEVICE)
 * [vmcu_model_t](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/vmcu_model_t)
+* [vmcu_registerpair_t](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/vmcu_registerpair_t)
