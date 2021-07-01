@@ -12,3 +12,4 @@
 * [vmcu_model_t](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/vmcu_model_t)
 * [vmcu_registerpair_t](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/vmcu_registerpair_t)
 * [vmcu_access_t](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/vmcu_access_t)
+* [vmcu_operand_t](https://github.com/Milo-D/libvmcu-Virtual-MCU-Library/wiki/vmcu_operand_t)
