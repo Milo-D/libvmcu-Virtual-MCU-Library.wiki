@@ -115,3 +115,7 @@ int main(const int argc, const char **argv) {
 0xff
 r31:r30
 ```
+
+### References
+
+[1] See https://en.wikipedia.org/wiki/Atmel_AVR_instruction_set for ```VMCU_OPTYPE``` abbreviations.
