@@ -3,34 +3,31 @@ This page covers the installation, from cloning to running, of libvmcu. If you d
 # Requirements
 
 * gcc
-* make
-* Linux/UNIX - based OS
+* cmake (minimum v3.10.2)
 
 ### GCC
-gcc is the compiler used to compile libvmcu. Personally I am using gcc version 7.5.0 when compiling.
+gcc is the compiler used to compile libvmcu. Personally I am using gcc v10.2.0 for the compilation.
 
-### Make
-make is the build automation tool for this project.
+### CMake
+CMake requires minimum v3.10.2
 
-### Linux/UNIX - based OS
-Currently libvmcu is Linux-only. So a Linux/UNIX - based OS is essential.
-
-# Installation
+# Setup
 
 Once all requirements are met, we can start to setup the project.
 
-**Step 1**: Clone this repo
+**Step 1**: Go to build-release/
 ```console
-You@Terminal:~$ git clone https://www.github.com/Milo-D/libvmcu-Virtual-MCU-Library.git/
+You@Terminal:~$ cd build-release/
 ```
 
-**Step 2**: Run 'make' to compile
+**Step 2**: Hit make
 ```console
-You@Terminal:~$ make clean all
+You@Terminal:~$ make -f build.mk
 ```
-Now we should have compiled an archive. libvmcu.a can be found in build/apps/
 
-**Step 3**: Create a small driver 
+Now we should have compiled an archive. libvmcu.a can be found in build-release/ Now change back to top level.
+
+**Step 3**: And create a small driver (prog.c)
 ```c
 #include <stdio.h>
 #include <stdlib.h>
@@ -55,18 +52,14 @@ can be found in engine/include/libvmcu/
  
 **Step 4**: Compile driver
 ```console
-You@Terminal:~$ gcc -Iengine/include/libvmcu/ -c driver.c -o driver.o
+You@Terminal:~$ gcc -Iengine/include/libvmcu/ -c prog.c -o prog.o
 ```
 
 **Step 5**: Link with lvmcu and lm
 ```console
-You@Terminal:~$ gcc -o driver driver.o -L/build/apps/ -lvmcu -lm
+You@Terminal:~$ gcc -o prog prog.o -Lbuild-release/ -lvmcu -lm
 ```
 
 That's it.
-
-# Installation - Troubleshooting
-
-- Do not forget to link math library (-lm)
 
 
