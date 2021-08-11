@@ -23,7 +23,7 @@ int main(const int argc, const char **argv) {
     // is current instruction a jmp or rjmp ?
     if(instr.key == VMCU_IKEY_JMP || instr.key == VMCU_IKEY_RJMP) {
 
-        printf("0x%04x\t", instr.addr);
+        printf("0x%04" PRIx32 "\t", instr.addr);
         printf("%s %s\n", instr.mnem.base, instr.mnem.src);
     }
 
