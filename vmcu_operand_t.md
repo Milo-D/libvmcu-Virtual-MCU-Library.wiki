@@ -42,22 +42,20 @@ typedef struct vmcu_operand {                 ///< operand structure
 
 static void print_operand_value(vmcu_operand_t *op) {
 
-    /* this subroutine handles the various operand types
-     * and prints the numerical value of op.
-     **/
+    /* printing value based on operand's type */
 
     switch(op->type) {
 
         case VMCU_OPTYPE_B:
 
-            printf("%d\n", op->b);
+            printf("%" PRIu8 "\n", op->b);
 
         break;
 
         case VMCU_OPTYPE_IO5:
         case VMCU_OPTYPE_IO6:
 
-            printf("0x%02x\n", op->io);
+            printf("0x%02" PRIx8 "\n", op->io);
 
         break;
 
@@ -65,25 +63,25 @@ static void print_operand_value(vmcu_operand_t *op) {
         case VMCU_OPTYPE_K6:
         case VMCU_OPTYPE_K8: 
 
-            printf("%d\n", op->k);
+            printf("%" PRIu8 "\n", op->k);
  
         break;
 
         case VMCU_OPTYPE_D7:
         case VMCU_OPTYPE_D16:
 
-            printf("0x%04x\n", op->d);
+            printf("0x%04" PRIx16 "\n", op->d);
 
         break;
 
 
         case VMCU_OPTYPE_P22: 
 
-            printf("0x%04x\n", op->p);
+            printf("0x%04" PRIx32 "\n", op->p);
 
         break;
 
-        /* [to be continued...] */
+        /* and so on... */
 
         default: break;
     }
@@ -91,9 +89,9 @@ static void print_operand_value(vmcu_operand_t *op) {
 
 int main(const int argc, const char **argv) {
    
-    vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
-
     vmcu_instr_t instr;
+
+    vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
     vmcu_disassemble_bytes(0xddf1, &instr, m328p);
 
     // pass vmcu_operand_t dest by reference
