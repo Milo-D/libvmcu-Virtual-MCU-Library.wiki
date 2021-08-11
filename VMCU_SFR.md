@@ -18,12 +18,12 @@ int main(const int argc, const char **argv) {
     vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
     vmcu_report_t *report = vmcu_analyze_ihex("file.hex", m328p);
 
-    for(int32_t i = 0; i < report->n_sfr; i++) {
+    for(uint32_t i = 0; i < report->n_sfr; i++) {
 
         vmcu_sfr_t *sfr = &report->sfr[i];
 
         if(sfr->id == VMCU_TIFR0)
-            printf("Found TIFR0 usage in file.hex\n");
+            printf("TIFR0 is being used in file.hex\n");
     }   
 
     vmcu_report_dtor(report);
@@ -36,7 +36,7 @@ int main(const int argc, const char **argv) {
 ### Possible Output
 
 ```console
-Found TIFR0 usage in file.hex
+TIFR0 is being used in file.hex
 ```
 
 ### Notes
