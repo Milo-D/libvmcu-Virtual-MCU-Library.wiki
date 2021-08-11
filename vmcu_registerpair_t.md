@@ -24,9 +24,9 @@ typedef struct vmcu_registerpair {            ///< registerpair structure (rh:rl
 
 int main(const int argc, const char **argv) {
    
-    vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
-
     vmcu_instr_t instr;
+
+    vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
     vmcu_disassemble_bytes(0xddf1, &instr, m328p);
 
     // print registerpair if source operand = RP
