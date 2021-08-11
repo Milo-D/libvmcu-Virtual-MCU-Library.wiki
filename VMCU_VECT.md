@@ -32,9 +32,9 @@ int main(const int argc, const char **argv) {
     vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
     vmcu_report_t *report = vmcu_analyze_ihex("file.hex", m328p);
 
-    for(int32_t i = 0; i < report->progsize; i++) {
+    for(uint32_t i = 0; i < report->progsize; i++) {
 
-        for(int32_t j = 0; j < report->n_vector; j++) {
+        for(uint32_t j = 0; j < report->n_vector; j++) {
 
             vmcu_vector_t *vector = &report->vector[j];
             vmcu_instr_t *isr_start = vector->xto->i;
