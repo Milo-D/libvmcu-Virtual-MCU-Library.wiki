@@ -53,12 +53,12 @@ static inline void print_regpair(const vmcu_registerpair_t *rp) {
 
 int main(const int argc, const char **argv) {
    
-    vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
+    uint32_t size = 0;
 
-    int32_t size = 0;
+    vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
     vmcu_instr_t *prog = vmcu_disassemble_ihex("file.hex", &size, m328p);
 
-    for(int32_t i = 0; i < size; i++) {
+    for(uint32_t i = 0; i < size; i++) {
 
         vmcu_instr_t *instr = &prog[i];
 
