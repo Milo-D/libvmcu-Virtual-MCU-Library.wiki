@@ -46,9 +46,9 @@ segment, since ```i/o ⊂ data```. But libvmcu will only set the smallest segmen
 
 int main(const int argc, const char **argv) {
    
-    vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
-
     vmcu_instr_t instr;
+
+    vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
     vmcu_disassemble_bytes(0xddf1, &instr, m328p);
 
     if(instr.writes.pc == true)
