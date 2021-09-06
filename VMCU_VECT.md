@@ -30,7 +30,7 @@ static void print_instruction(const vmcu_instr_t *instr) {
 int main(const int argc, const char **argv) {
    
     vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
-    vmcu_report_t *report = vmcu_analyze_ihex("file.hex", m328p);
+    vmcu_report_t *report = vmcu_analyze_file("file.hex", m328p);
 
     for(uint32_t i = 0; i < report->progsize; i++) {
 
