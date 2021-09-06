@@ -26,7 +26,7 @@ int main(const int argc, const char **argv) {
     vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
 
     // pass m328p to the analyzer in order to start analysis of "file.hex"
-    vmcu_report_t *report = vmcu_analyze_ihex("file.hex", m328p);
+    vmcu_report_t *report = vmcu_analyze_file("file.hex", m328p);
 
     // do something...
 
