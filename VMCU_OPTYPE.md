@@ -56,7 +56,7 @@ int main(const int argc, const char **argv) {
     uint32_t size = 0;
 
     vmcu_model_t *m328p = vmcu_model_ctor(VMCU_DEVICE_M328P);
-    vmcu_instr_t *prog = vmcu_disassemble_ihex("file.hex", &size, m328p);
+    vmcu_instr_t *prog = vmcu_disassemble_file("file.hex", &size, m328p);
 
     for(uint32_t i = 0; i < size; i++) {
 
